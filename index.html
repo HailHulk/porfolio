@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio của Nguyễn Hữu Tiến - Sinh viên Thiết kế Web tại FPT Polytechnic">
+    <meta name="keywords" content="web developer, web designer, portfolio, HTML, CSS, JavaScript">
+    <meta name="author" content="Nguyễn Hữu Tiến">
+
+    <title>Nguyễn Hữu Tiến - Web Developer Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+         NAVIGATION BAR
+    ============================================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="gradient-text">NVA</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Kỹ năng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Dự án</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Kinh nghiệm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Liên hệ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+    ============================================= -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-12 text-center">
+                    <div class="hero-content" data-aos="fade-up">
+                        <!-- Avatar -->
+                        <div class="hero-avatar mb-4">
+                            <div class="avatar-circle">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                        </div>
+
+                        <!-- Name -->
+                        <h1 class="hero-title mb-3">
+                            <span class="gradient-text">Nguyễn Hữu Tiến</span>
+                        </h1>
+
+                        <!-- Role -->
+                        <div class="hero-subtitle mb-3">
+                            <span class="typed-text"></span>
+                            <span class="cursor">&nbsp;</span>
+                        </div>
+
+                        <!-- Description -->
+                        <p class="hero-description mb-4">
+                            Sinh viên Thiết kế Web - Cao đẳng FPT Polytechnic
+                        </p>
+
+                        <!-- Social Links -->
+                        <div class="social-links mb-5">
+                            <a href="https://github.com/HailHulk" target="_blank" class="social-link" title="GitHub">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-h%E1%BB%AFu-ti%E1%BA%BFn-a036172b5/"
+                                target="_blank" class="social-link" title="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="https://www.facebook.com/mai.nguyen.958805/" target="_blank" class="social-link"
+                                title="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="mailto:nguyenvana@example.com" class="social-link" title="Email">
+                                <i class="bi bi-envelope-fill"></i>
+                            </a>
+                        </div>
+
+                        <!-- CTA Buttons -->
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary btn-lg me-3 smooth-scroll">
+                                <i class="bi bi-folder-fill me-2"></i>Xem dự án
+                            </a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg smooth-scroll">
+                                <i class="bi bi-envelope-fill me-2"></i>Liên hệ
+                            </a>
+                        </div>
+
+                        <!-- Scroll Down Arrow -->
+                        <div class="scroll-down">
+                            <a href="#about" class="smooth-scroll">
+                                <i class="bi bi-chevron-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Animated Background -->
+        <div class="hero-bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+    ============================================= -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="gradient-text">Giới thiệu</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="about-content">
+                        <h3 class="mb-4">Xin chào! Tôi là Nguyễn Hữu Tiến</h3>
+                        <p class="lead mb-4">
+                            Một sinh viên đam mê thiết kế và phát triển web tại Cao đẳng FPT Polytechnic.
+                        </p>
+                        <p class="mb-4">
+                            Với nền tảng vững chắc về <strong>HTML, CSS và JavaScript</strong>, tôi luôn tìm kiếm cơ hội
+                            để học hỏi và áp dụng những công nghệ mới nhất trong lĩnh vực web development.
+                        </p>
+                        <p class="mb-4">
+                            Mục tiêu của tôi là trở thành một <strong>Full-stack Developer</strong> chuyên nghiệp, tạo
+                            ra những sản phẩm web có giá trị và mang lại trải nghiệm tốt nhất cho người dùng.
+                        </p>
+
+                        <div class="about-info mt-4">
+                            <div class="info-item">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>Hồ Chí Minh, Việt Nam</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-mortarboard-fill"></i>
+                                <span>FPT Polytechnic</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="bi bi-translate"></i>
+                                <span>Tiếng Việt, English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="bi bi-code-slash"></i>
+                                </div>
+                                <h4>Clean Code</h4>
+                                <p>Viết code sạch, dễ đọc và bảo trì</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="bi bi-palette-fill"></i>
+                                </div>
+                                <h4>Creative Design</h4>
+                                <p>Thiết kế sáng tạo và hiện đại</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="bi bi-lightning-charge-fill"></i>
+                                </div>
+                                <h4>Fast Performance</h4>
+                                <p>Tối ưu hiệu suất cao nhất</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-box">
+                                <div class="feature-icon">
+                                    <i class="bi bi-award-fill"></i>
+                                </div>
+                                <h4>Best Quality</h4>
+                                <p>Cam kết chất lượng tốt nhất</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SKILLS SECTION
+    ============================================= -->
+    <section id="skills" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="gradient-text">Kỹ năng</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="row">
+                <!-- HTML -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">📄</span>
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-orange" role="progressbar" style="width: 0%" data-width="90">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">🎨</span>
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-blue" role="progressbar" style="width: 0%" data-width="85">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">⚡</span>
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-yellow" role="progressbar" style="width: 0%" data-width="80">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">🅱️</span>
+                            <span class="skill-name">Bootstrap</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-purple" role="progressbar" style="width: 0%" data-width="85">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Design -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">📱</span>
+                            <span class="skill-name">Responsive Design</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-green" role="progressbar" style="width: 0%" data-width="90">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UI/UX -->
+                <div class="col-lg-6 mb-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-icon">🎭</span>
+                            <span class="skill-name">UI/UX Design</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-pink" role="progressbar" style="width: 0%" data-width="80">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PROJECTS SECTION
+    ============================================= -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="gradient-text">Dự án</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/HailHulk?tab=repositories" target="_blank"
+                                    class="btn btn-light btn-sm">
+                                    <i class="bi bi-eye-fill"></i> Xem chi tiết
+                                </a>
+                            </div>
+                            <div class="project-emoji">🛍️</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Website</h3>
+                            <p class="project-description">
+                                Trang web thương mại điện tử responsive với giỏ hàng và thanh toán
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/HailHulk?tab=repositories" target="_blank"
+                                    class="btn btn-light btn-sm">
+                                    <i class="bi bi-eye-fill"></i> Xem chi tiết
+                                </a>
+                            </div>
+                            <div class="project-emoji">💼</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Portfolio Template</h3>
+                            <p class="project-description">
+                                Mẫu portfolio sáng tạo với hiệu ứng animation hiện đại
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - ĐÃ SỬA THÀNH DỰ BÁO THỜI TIẾT -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/HailHulk?tab=repositories" target="_blank"
+                                    class="btn btn-light btn-sm">
+                                    <i class="bi bi-eye-fill"></i> Xem chi tiết
+                                </a>
+                            </div>
+                            <div class="project-emoji">☁️</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Dự báo thời tiết</h3>
+                            <p class="project-description">
+                                Ứng dụng dự báo thời tiết với giao diện trực quan và dữ liệu thời gian thực
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Weather API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <a href="https://github.com/HailHulk?tab=repositories" target="_blank"
+                                    class="btn btn-light btn-sm">
+                                    <i class="bi bi-eye-fill"></i> Xem chi tiết
+                                </a>
+                            </div>
+                            <div class="project-emoji">🎵</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Music Player</h3>
+                            <p class="project-description">
+                                Trình phát nhạc với giao diện đẹp mắt và nhiều tính năng
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         EXPERIENCE SECTION
+    ============================================= -->
+    <section id="experience" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="gradient-text">Kinh nghiệm</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-icon">
+                            <i class="bi bi-book-fill"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - Hiện tại</span>
+                            <h4>Sinh viên Thiết kế Web</h4>
+                            <h5>Cao đẳng FPT Polytechnic</h5>
+                            <p>Học tập và phát triển kỹ năng lập trình web, tham gia các dự án thực tế và nghiên cứu các
+                                công nghệ mới nhất.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-icon">
+                            <i class="bi bi-briefcase-fill"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h4>Freelance Web Developer</h4>
+                            <h5>Các dự án cá nhân</h5>
+                            <p>Thiết kế và phát triển website cho khách hàng, tối ưu SEO và trải nghiệm người dùng.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3 -->
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-icon">
+                            <i class="bi bi-lightbulb-fill"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023</span>
+                            <h4>Bắt đầu học lập trình tại CyberSoft</h4>
+                            <h5>Học trên lớp & Tự học</h5>
+                            <p>Bắt đầu hành trình học lập trình web với HTML, CSS, Bootstrap,JavaScript, React, NodeJS... qua khóa học của trung tâm CyberSoft.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+    ============================================= -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-title text-center mb-5" data-aos="fade-up">
+                <h2 class="gradient-text">Liên hệ</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="contact-info">
+                        <h3 class="mb-4">Thông tin liên hệ</h3>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Email</h5>
+                                <p>huutiennguyen098@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Điện thoại</h5>
+                                <p>0386745482</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h5>Địa chỉ</h5>
+                                <p>Hồ Chí Minh, Việt Nam</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-social mt-4">
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-form">
+                        <div id="formMessage" class="alert alert-success d-none" role="alert"></div>
+
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Họ và tên *" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Email *" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="subject" placeholder="Chủ đề">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" rows="5" placeholder="Tin nhắn *"
+                                required></textarea>
+                        </div>
+
+                        <button type="button" id="submitBtn" class="btn btn-primary btn-lg w-100">
+                            <i class="bi bi-send-fill me-2"></i>Gửi tin nhắn
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p class="footer-text mb-0">
+                        © 2025 <span class="gradient-text">Nguyễn Hữu Tiến</span>. All rights reserved.
+                    </p>
+                    <p class="footer-subtext mt-2">
+                        Made with <i class="bi bi-heart-fill text-danger"></i> using HTML, CSS & JavaScript
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         SCROLL TO TOP BUTTON
+    ============================================= -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- ============================================
+         JAVASCRIPT FILES
+    ============================================= -->
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

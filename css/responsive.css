@@ -1,0 +1,588 @@
+/* ===================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   =================================== */
+
+/* ===================================
+   EXTRA LARGE DEVICES (≥1400px)
+   =================================== */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero-title {
+        font-size: 5rem;
+    }
+    
+    .section-title h2 {
+        font-size: 3.5rem;
+    }
+}
+
+/* ===================================
+   LARGE DEVICES (≥1200px)
+   =================================== */
+@media (min-width: 1200px) {
+    .hero-subtitle {
+        font-size: 2rem;
+    }
+}
+
+/* ===================================
+   MEDIUM DEVICES (Tablets, ≥768px and <992px)
+   =================================== */
+@media (max-width: 991.98px) {
+    /* Navigation */
+    .navbar-nav {
+        padding: 20px 0;
+        text-align: center;
+    }
+    
+    .navbar-nav .nav-link {
+        margin: 10px 0;
+        padding: 10px 0;
+    }
+    
+    /* Hero Section */
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .hero-buttons .btn {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    /* Section Padding */
+    .section-padding {
+        padding: 70px 0;
+    }
+    
+    /* Section Title */
+    .section-title h2 {
+        font-size: 2.5rem;
+    }
+    
+    /* About Section */
+    .about-content h3 {
+        font-size: 1.8rem;
+    }
+    
+    .feature-box {
+        margin-bottom: 20px;
+    }
+    
+    /* Timeline */
+    .timeline-item {
+        padding-left: 70px;
+    }
+    
+    .timeline-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.3rem;
+    }
+    
+    /* Contact Section */
+    .contact-info,
+    .contact-form {
+        margin-bottom: 30px;
+    }
+}
+
+/* ===================================
+   SMALL DEVICES (Phones, <768px)
+   =================================== */
+@media (max-width: 767.98px) {
+    /* Global */
+    body {
+        font-size: 14px;
+    }
+    
+    /* Navigation */
+    .navbar {
+        padding: 15px 0;
+    }
+    
+    .navbar-brand {
+        font-size: 24px;
+    }
+    
+    .navbar-toggler {
+        padding: 8px 10px;
+    }
+    
+    /* Hero Section */
+    .hero-section {
+        min-height: auto;
+        padding: 100px 0 50px;
+    }
+    
+    .hero-avatar {
+        margin-bottom: 30px;
+    }
+    
+    .avatar-circle {
+        width: 120px;
+        height: 120px;
+        font-size: 60px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.2rem;
+        min-height: 40px;
+    }
+    
+    .hero-description {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+    
+    .social-links {
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .social-link {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+    
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        padding: 12px 25px;
+        font-size: 0.95rem;
+        width: 100%;
+        margin: 0 !important;
+    }
+    
+    .scroll-down {
+        bottom: 20px;
+    }
+    
+    .scroll-down i {
+        font-size: 28px;
+    }
+    
+    /* Floating Shapes - Hide on mobile */
+    .floating-shape {
+        display: none;
+    }
+    
+    /* Section Padding */
+    .section-padding {
+        padding: 50px 0;
+    }
+    
+    /* Section Title */
+    .section-title {
+        margin-bottom: 30px !important;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .title-divider {
+        width: 60px;
+        height: 3px;
+    }
+    
+    /* About Section */
+    .about-content {
+        margin-bottom: 30px;
+    }
+    
+    .about-content h3 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .about-content .lead {
+        font-size: 1rem;
+    }
+    
+    .about-content p {
+        font-size: 0.95rem;
+    }
+    
+    .info-item {
+        font-size: 0.95rem;
+    }
+    
+    .info-item i {
+        font-size: 20px;
+    }
+    
+    .feature-box {
+        padding: 25px;
+        margin-bottom: 15px;
+    }
+    
+    .feature-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+    
+    .feature-box h4 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    
+    .feature-box p {
+        font-size: 0.9rem;
+    }
+    
+    /* Skills Section */
+    .skill-item {
+        margin-bottom: 25px;
+    }
+    
+    .skill-icon {
+        font-size: 28px;
+        margin-right: 10px;
+    }
+    
+    .skill-name {
+        font-size: 1rem;
+    }
+    
+    .skill-percentage {
+        font-size: 1rem;
+    }
+    
+    .progress {
+        height: 10px;
+    }
+    
+    /* Projects Section */
+    .project-card {
+        margin-bottom: 20px;
+    }
+    
+    .project-image {
+        height: 200px;
+    }
+    
+    .project-emoji {
+        font-size: 80px;
+    }
+    
+    .project-content {
+        padding: 20px;
+    }
+    
+    .project-title {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+    
+    .project-description {
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+    
+    .tag {
+        padding: 5px 12px;
+        font-size: 0.8rem;
+    }
+    
+    /* Timeline */
+    .timeline-item {
+        padding-left: 60px;
+        margin-bottom: 35px;
+    }
+    
+    .timeline-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+    
+    .timeline-content {
+        padding: 20px;
+    }
+    
+    .timeline-date {
+        font-size: 0.85rem;
+        padding: 4px 12px;
+        margin-bottom: 12px;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+    
+    .timeline-content h5 {
+        font-size: 1rem;
+        margin-bottom: 12px;
+    }
+    
+    .timeline-content p {
+        font-size: 0.9rem;
+    }
+    
+    /* Contact Section */
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+        margin-bottom: 25px;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.5rem;
+        margin-bottom: 25px;
+    }
+    
+    .contact-item {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    
+    .contact-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+    
+    .contact-text h5 {
+        font-size: 0.9rem;
+    }
+    
+    .contact-text p {
+        font-size: 1rem;
+    }
+    
+    .contact-social .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+    
+    .form-control {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 30px 0;
+    }
+    
+    .footer-text {
+        font-size: 1rem;
+    }
+    
+    .footer-subtext {
+        font-size: 0.9rem;
+    }
+    
+    /* Scroll to Top Button */
+    .scroll-top-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* ===================================
+   EXTRA SMALL DEVICES (<576px)
+   =================================== */
+@media (max-width: 575.98px) {
+    /* Container */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    /* Hero Section */
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .avatar-circle {
+        width: 100px;
+        height: 100px;
+        font-size: 50px;
+    }
+    
+    /* Section Title */
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    /* About Section */
+    .about-content h3 {
+        font-size: 1.3rem;
+    }
+    
+    .feature-box {
+        padding: 20px;
+    }
+    
+    /* Projects */
+    .project-image {
+        height: 180px;
+    }
+    
+    .project-emoji {
+        font-size: 70px;
+    }
+    
+    .project-title {
+        font-size: 1.2rem;
+    }
+    
+    /* Timeline */
+    .timeline-item {
+        padding-left: 50px;
+    }
+    
+    .timeline-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+    
+    .timeline-content h4 {
+        font-size: 1.1rem;
+    }
+    
+    /* Contact */
+    .contact-info h3 {
+        font-size: 1.3rem;
+    }
+    
+    .form-control {
+        padding: 10px;
+    }
+}
+
+/* ===================================
+   LANDSCAPE ORIENTATION (Mobile)
+   =================================== */
+@media (max-width: 767.98px) and (orientation: landscape) {
+    .hero-section {
+        padding: 80px 0 30px;
+    }
+    
+    .avatar-circle {
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    
+    .scroll-down {
+        display: none;
+    }
+}
+
+/* ===================================
+   PRINT STYLES
+   =================================== */
+@media print {
+    .navbar,
+    .scroll-top-btn,
+    .scroll-down,
+    .hero-bg-animation,
+    .floating-shape {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .section-padding {
+        padding: 30px 0;
+    }
+    
+    a {
+        color: black;
+    }
+}
+
+/* ===================================
+   HIGH RESOLUTION DISPLAYS
+   =================================== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Optimize for retina displays */
+    .avatar-circle,
+    .feature-icon,
+    .timeline-icon,
+    .contact-icon {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* ===================================
+   DARK MODE SUPPORT
+   =================================== */
+@media (prefers-color-scheme: dark) {
+    /* Already dark by default */
+}
+
+/* ===================================
+   REDUCED MOTION
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .floating-shape {
+        animation: none;
+    }
+    
+    .hero-avatar {
+        animation: none;
+    }
+    
+    .cursor {
+        animation: none;
+    }
+}
